@@ -1,0 +1,314 @@
+{
+  "scene": {
+    "id": "Chapter 1",
+    "nodes": [
+      {
+        "id": "dndnode_58909da8-45ce-4cee-9b6e-b8380d8f5b30",
+        "type": "Untimed",
+        "videoId": "C1-S1-G1-01",
+        "hsl_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/369781331943be8d5f0935fa7e08a84a/manifest/video.m3u8",
+        "dash_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/aa5414cf97500ddc701a9960e262e6d7/manifest/video.mpd",
+        "choices_appear_at": "46000",
+        "choices": [
+          {
+            "text": "You are the girl with weird hear, right?",
+            "targetId": "dndnode_72fbbf8e-0ff9-4fc8-a466-fca9cd4ce31d",
+            "transition_img": ""
+          },
+          {
+            "text": "You're the girl who teased me, right?",
+            "targetId": "dndnode_e8b79831-a967-4f3a-aeec-98ccb51c4f66",
+            "transition_img": ""
+          },
+          {
+            "text": "Maybe we could start over, right?",
+            "targetId": "dndnode_cd32da5a-28c9-468c-b99f-25716e5347c9",
+            "transition_img": ""
+          }
+        ],
+        "defaultChoice": "",
+        "video_link": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/369781331943be8d5f0935fa7e08a84a/watch",
+        "transition_img": "",
+        "loop": {
+          "start": "50000",
+          "end": "70000"
+        }
+      },
+      {
+        "id": "dndnode_72fbbf8e-0ff9-4fc8-a466-fca9cd4ce31d",
+        "type": "Untimed",
+        "videoId": "C1-S1-02",
+        "hsl_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/2908e0d48d9c7c9b06e90efb053539a4/watch",
+        "dash_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/2908e0d48d9c7c9b06e90efb053539a4/manifest/video.mpd",
+        "choices_appear_at": "46000",
+        "choices": [],
+        "defaultChoice": {
+          "targetId": "dndnode_e0520b28-a855-42c7-b566-ed1d320d8e97",
+          "targetNodeText": "",
+          "transition_img": ""
+        },
+        "video_link": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/2908e0d48d9c7c9b06e90efb053539a4/watch",
+        "transition_img": "",
+        "incoming_nodes": [
+          "dndnode_58909da8-45ce-4cee-9b6e-b8380d8f5b30"
+        ]
+      },
+      {
+        "id": "dndnode_e8b79831-a967-4f3a-aeec-98ccb51c4f66",
+        "type": "Untimed",
+        "videoId": "C1-S1-03",
+        "hsl_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/2908e0d48d9c7c9b06e90efb053539a4/manifest/video.m3u8",
+        "dash_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/2908e0d48d9c7c9b06e90efb053539a4/manifest/video.mpd",
+        "choices_appear_at": "0",
+        "choices": [],
+        "defaultChoice": {
+          "targetId": "dndnode_e0520b28-a855-42c7-b566-ed1d320d8e97",
+          "targetNodeText": "",
+          "transition_img": ""
+        },
+        "video_link": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/2908e0d48d9c7c9b06e90efb053539a4/watch",
+        "transition_img": "",
+        "incoming_nodes": [
+          "dndnode_58909da8-45ce-4cee-9b6e-b8380d8f5b30"
+        ]
+      },
+      {
+        "id": "dndnode_e0520b28-a855-42c7-b566-ed1d320d8e97",
+        "type": "Timed",
+        "videoId": "C1-S1-05",
+        "hsl_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/425ec3853e806e42e567b5c329781bf2/manifest/video.m3u8",
+        "dash_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/425ec3853e806e42e567b5c329781bf2/manifest/video.mpd",
+        "choices_appear_at": "23000",
+        "choices": [
+          {
+            "text": "Fishing",
+            "targetId": "dndnode_28910906-1dd4-474c-974f-51fc6d21d88d",
+            "transition_img": ""
+          },
+          {
+            "text": "Hearing live music",
+            "targetId": "dndnode_3150ca60-abc8-4691-a3fe-9cc7d2e6b542",
+            "transition_img": ""
+          }
+        ],
+        "defaultChoice": {
+          "targetId": "dndnode_c85f0744-cb53-4421-8a58-355015654d54",
+          "targetNodeText": "",
+          "transition_img": ""
+        },
+        "video_link": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/425ec3853e806e42e567b5c329781bf2/watch",
+        "transition_img": "https://imagedelivery.net/Ig_rE6uK4J6SFx9mrj42PA/2fcdab03-4eed-4401-610c-8301432e4200/public",
+        "incoming_nodes": [
+          "dndnode_72fbbf8e-0ff9-4fc8-a466-fca9cd4ce31d",
+          "dndnode_e8b79831-a967-4f3a-aeec-98ccb51c4f66",
+          "dndnode_cd32da5a-28c9-468c-b99f-25716e5347c9"
+        ]
+      },
+      {
+        "id": "dndnode_cd32da5a-28c9-468c-b99f-25716e5347c9",
+        "type": "Untimed",
+        "videoId": "C1-S1-04",
+        "hsl_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/364adddbc3113f7fcf22d69e76a7178e/manifest/video.m3u8",
+        "dash_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/364adddbc3113f7fcf22d69e76a7178e/manifest/video.mpd",
+        "choices_appear_at": "0",
+        "choices": [],
+        "defaultChoice": {
+          "targetId": "dndnode_e0520b28-a855-42c7-b566-ed1d320d8e97",
+          "targetNodeText": "",
+          "transition_img": ""
+        },
+        "video_link": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/364adddbc3113f7fcf22d69e76a7178e/watch",
+        "transition_img": "",
+        "incoming_nodes": [
+          "dndnode_58909da8-45ce-4cee-9b6e-b8380d8f5b30"
+        ]
+      },
+      {
+        "id": "dndnode_28910906-1dd4-474c-974f-51fc6d21d88d",
+        "type": "Untimed",
+        "videoId": "C1-S1-06",
+        "hsl_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/0b9daeb65496548f5e4f4955e91126f7/manifest/video.m3u8",
+        "dash_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/0b9daeb65496548f5e4f4955e91126f7/manifest/video.mpd",
+        "choices_appear_at": "0",
+        "choices": [],
+        "defaultChoice": {
+          "targetId": "dndnode_e02e8de9-4bfd-4cea-b4ae-4f657d8034f9",
+          "targetNodeText": "",
+          "transition_img": ""
+        },
+        "video_link": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/0b9daeb65496548f5e4f4955e91126f7/watch",
+        "transition_img": "",
+        "incoming_nodes": [
+          "dndnode_e0520b28-a855-42c7-b566-ed1d320d8e97"
+        ]
+      },
+      {
+        "id": "dndnode_c85f0744-cb53-4421-8a58-355015654d54",
+        "type": "Untimed",
+        "videoId": "C1-S1-07",
+        "hsl_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/8edc3ba3f6f1e1c527a5a787c29ae695/manifest/video.m3u8",
+        "dash_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/8edc3ba3f6f1e1c527a5a787c29ae695/manifest/video.mpd",
+        "choices_appear_at": "0",
+        "choices": [],
+        "defaultChoice": {
+          "targetId": "dndnode_e02e8de9-4bfd-4cea-b4ae-4f657d8034f9",
+          "targetNodeText": "",
+          "transition_img": ""
+        },
+        "video_link": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/8edc3ba3f6f1e1c527a5a787c29ae695/watch",
+        "transition_img": "",
+        "incoming_nodes": [
+          "dndnode_e0520b28-a855-42c7-b566-ed1d320d8e97"
+        ]
+      },
+      {
+        "id": "dndnode_3150ca60-abc8-4691-a3fe-9cc7d2e6b542",
+        "type": "Untimed",
+        "videoId": "C1-S1-08",
+        "hsl_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/97276a452582378eeffc237dca593b0a/manifest/video.m3u8",
+        "dash_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/97276a452582378eeffc237dca593b0a/manifest/video.mpd",
+        "choices_appear_at": "0",
+        "choices": [],
+        "defaultChoice": {
+          "targetId": "dndnode_e02e8de9-4bfd-4cea-b4ae-4f657d8034f9",
+          "targetNodeText": "",
+          "transition_img": ""
+        },
+        "video_link": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/97276a452582378eeffc237dca593b0a/watch",
+        "transition_img": "",
+        "incoming_nodes": [
+          "dndnode_e0520b28-a855-42c7-b566-ed1d320d8e97"
+        ]
+      },
+      {
+        "id": "dndnode_77c23b0c-b431-45bc-ae6f-5dcbf76753a1",
+        "type": "Untimed",
+        "videoId": "C1-S2-02",
+        "hsl_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/24df96641d97436eb1f67559f35d4fa1/manifest/video.m3u8",
+        "dash_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/24df96641d97436eb1f67559f35d4fa1/manifest/video.mpd",
+        "choices_appear_at": "0",
+        "choices": [
+          {
+            "text": "Default Text",
+            "targetId": "dndnode_e02e8de9-4bfd-4cea-b4ae-4f657d8034f9"
+          }
+        ],
+        "defaultChoice": {
+          "targetId": "",
+          "targetNode": "",
+          "transition_img": ""
+        },
+        "video_link": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/24df96641d97436eb1f67559f35d4fa1/watch",
+        "transition_img": "",
+        "incoming_nodes": [
+          "dndnode_e02e8de9-4bfd-4cea-b4ae-4f657d8034f9"
+        ]
+      },
+      {
+        "id": "dndnode_1683943e-4c8d-42e5-9f4b-b7e2c49ad0e3",
+        "type": "Untimed",
+        "videoId": "C1-S2-03",
+        "hsl_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/96b2c2481e7f116eb8923ec74373b45f/manifest/video.m3u8",
+        "dash_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/96b2c2481e7f116eb8923ec74373b45f/manifest/video.mpd",
+        "choices_appear_at": "0",
+        "choices": [
+          {
+            "text": "Default Text",
+            "targetId": "dndnode_e02e8de9-4bfd-4cea-b4ae-4f657d8034f9"
+          }
+        ],
+        "defaultChoice": {
+          "targetId": "",
+          "targetNode": "",
+          "transition_img": ""
+        },
+        "video_link": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/96b2c2481e7f116eb8923ec74373b45f/watch",
+        "transition_img": "",
+        "incoming_nodes": [
+          "dndnode_e02e8de9-4bfd-4cea-b4ae-4f657d8034f9"
+        ]
+      },
+      {
+        "id": "dndnode_97825c63-82a2-4a22-bf41-562ea795bdd7",
+        "type": "Untimed",
+        "videoId": "C1-S2-04",
+        "hsl_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/5751533515f2c3ae6b1d13aee739b84c/manifest/video.m3u8",
+        "dash_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/5751533515f2c3ae6b1d13aee739b84c/manifest/video.mpd",
+        "choices_appear_at": "0",
+        "choices": [
+          {
+            "text": "Default Text",
+            "targetId": "dndnode_e02e8de9-4bfd-4cea-b4ae-4f657d8034f9"
+          }
+        ],
+        "defaultChoice": {
+          "targetId": "",
+          "targetNode": "",
+          "transition_img": ""
+        },
+        "video_link": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/5751533515f2c3ae6b1d13aee739b84c/watch",
+        "transition_img": "",
+        "incoming_nodes": [
+          "dndnode_e02e8de9-4bfd-4cea-b4ae-4f657d8034f9"
+        ]
+      },
+      {
+        "id": "dndnode_a760185d-3266-4bc9-ada4-42c704202168",
+        "type": "Untimed",
+        "videoId": "C1-S2-05",
+        "hsl_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/f68d5f9563598be5dccca0554387b080/manifest/video.m3u8",
+        "dash_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/f68d5f9563598be5dccca0554387b080/manifest/video.mpd",
+        "choices_appear_at": "0",
+        "choices": [],
+        "defaultChoice": {
+          "targetId": "",
+          "targetNode": "",
+          "transition_img": ""
+        },
+        "video_link": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/f68d5f9563598be5dccca0554387b080/watch",
+        "transition_img": "",
+        "incoming_nodes": [
+          "dndnode_e02e8de9-4bfd-4cea-b4ae-4f657d8034f9"
+        ]
+      },
+      {
+        "id": "dndnode_e02e8de9-4bfd-4cea-b4ae-4f657d8034f9",
+        "type": "exploratory",
+        "videoId": "C1-S2-G1-01",
+        "hsl_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/16333885ac2b28273d5eb0c36405fb4f/manifest/video.m3u8",
+        "dash_manifest_url": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/16333885ac2b28273d5eb0c36405fb4f/manifest/video.mpd",
+        "choices_appear_at": "13500",
+        "choices": [
+          {
+            "text": "Default Text",
+            "targetId": "dndnode_77c23b0c-b431-45bc-ae6f-5dcbf76753a1"
+          },
+          {
+            "text": "Default Text",
+            "targetId": "dndnode_1683943e-4c8d-42e5-9f4b-b7e2c49ad0e3"
+          },
+          {
+            "text": "Default Text",
+            "targetId": "dndnode_97825c63-82a2-4a22-bf41-562ea795bdd7"
+          }
+        ],
+        "defaultChoice": {
+          "targetId": "dndnode_a760185d-3266-4bc9-ada4-42c704202168",
+          "targetNodeText": "",
+          "transition_img": ""
+        },
+        "video_link": "https://customer-cu1xqvj5dhg4aodi.cloudflarestream.com/16333885ac2b28273d5eb0c36405fb4f/watch",
+        "transition_img": "",
+        "incoming_nodes": [
+          "dndnode_c85f0744-cb53-4421-8a58-355015654d54",
+          "dndnode_3150ca60-abc8-4691-a3fe-9cc7d2e6b542",
+          "dndnode_28910906-1dd4-474c-974f-51fc6d21d88d",
+          "dndnode_77c23b0c-b431-45bc-ae6f-5dcbf76753a1",
+          "dndnode_1683943e-4c8d-42e5-9f4b-b7e2c49ad0e3",
+          "dndnode_97825c63-82a2-4a22-bf41-562ea795bdd7"
+        ]
+      }
+    ]
+  },
+  "chapter": "The Makeover"
+}

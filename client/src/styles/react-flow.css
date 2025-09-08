@@ -1,0 +1,14 @@
+ @keyframes dash {
+  to {
+    stroke-dashoffset: -12;
+  }
+}
+
+.connection-handler{
+  height: 100%;
+  width: 12%;
+}
+
+.react-flow__node {
+  pointer-events: auto;
+}
